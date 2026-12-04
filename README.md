@@ -45,16 +45,14 @@ Participants should review the [Assignment Submission Guide](https://github.com/
 
 | Assessment   | Content                            | Due Dates   | 
 |--------------|------------------------------------|--------------|
-| Assignment 1 | Classification (Sessions 1, 2)     | Nov 16 | 
-| Assignment 2 | Regression (Sessions 3, 4)         | Nov 25    |
-| Assignment 3 | Clustering & Resampling (Sessions 5, 6) | Dec 02   |
+| Assignment 1 | Classification (Sessions 1, 2)     | Dec 14 | 
+| Assignment 2 | Regression (Sessions 3, 4)         | Jan 11    |
+| Assignment 3 | Clustering & Resampling (Sessions 5, 6) | Jan 19   |
 
 ### Contacts
-**Questions can be submitted to the _#dsf2-help_ channel on Slack**
-* Technical Facilitator: **Fan**. Questions can be sent via [Slack](https://uoft-dsi-certificates.slack.com/team/U08E2FPQ43F)
-* Learning Support Staff: **Vishakh**. Questions can be sent via [Slack](https://uoft-dsi-certificates.slack.com/team/U087AAL9Y78)
-* Learning Support Staff: **Kasra**. Questions can be sent via [Slack](https://uoft-dsi-certificates.slack.com/team/U0ASXQSJBHP)
-* Learning Support Staff: **Edward**. Questions can be sent via [Slack](https://uoft-dsi-certificates.slack.com/team/U090NAV8Z8U)
+**Questions can be submitted to the _#dsf3-help_ channel on Slack**
+* Technical Facilitator: **Julia**. Questions can be sent via [Slack](https://uoft-dsi-certificates..com/team/U06D4QM7YEA)
+* Learning Support Staff: **Alysha**. Questions can be sent via [Slack]([https://uoft-dsi-certificates.slack.com/team/U087AAL9Y78](https://uoft-dsi-certificates.slack.com/team/U0BRCL62MH9))
 
 
 ### Delivery of the Learning Module
